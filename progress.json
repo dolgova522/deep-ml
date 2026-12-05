@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-05T10:59:54.033Z",
+  "items": {
+    "problem:1059": {
+      "kind": "problem",
+      "id": "1059",
+      "title": "Pad and Truncate Tokenized Sequences",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1059",
+      "path": "problems/1059-pad-and-truncate-tokenized-sequences",
+      "first_solved_at": "2026-12-05T10:59:49.388Z",
+      "last_pushed_at": "2026-12-05T10:59:49.388Z",
+      "language": "python",
+      "lines": 17
+    }
+  }
+}
